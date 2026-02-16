@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+trade_history.json
+price_history.json
+portfolio_state.json
+*.log
